@@ -1,0 +1,1 @@
+{"client_id":"https://raw.githubusercontent.com/atul9211/jarvis-fast-browser/main/swish-client.json","client_name":"Jarvis","redirect_uris":["https://agent.meta.ai/api/hatch/oauth/callback"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none"}
